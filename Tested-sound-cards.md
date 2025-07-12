@@ -19,8 +19,6 @@ EPOS EPOS EXPAND 40T at usb-xhci-hcd.0-1, full speed
 ```
 
 ## Jabra SPEAK 510 USB
-                      Jabra SPEAK 510 USB at usb-xhci-hcd.0-1, full speed
 ```
-USB-Audio - Jabra SPEAK 510 USB
-                      Jabra SPEAK 510 USB at usb-xhci-hcd.0-1, full speed
+Jabra SPEAK 510 USB at usb-xhci-hcd.0-1, full speed
 ```
