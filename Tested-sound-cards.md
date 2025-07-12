@@ -1,4 +1,4 @@
-# Editing Find below information on the different tested sound cards
+# Information on the different tested sound cards
 
 Find below an overview over the tested sound cards
 
