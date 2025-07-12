@@ -23,7 +23,7 @@ The sound card has been detected correctly. Sound can be played on the speakerph
 GN Netcom A/S Jabra EVOLVE 20 SE MS at usb-xhci-hcd.0-1, 
 ```
 ### Result
-The sound card has been detected correctly. Sound can be played on the speakerphone and it's microphone recordes the sound. Due to a very loud level the recording is distorted. 
+The sound card has been detected correctly. Sound can be played on the speakerphone and it's microphone recordes the sound. Due to a very loud level the recording is slightly distorted. 
 
 
 ## Jabra SPEAK 510 USB
@@ -31,10 +31,10 @@ The sound card has been detected correctly. Sound can be played on the speakerph
 Jabra SPEAK 510 USB at usb-xhci-hcd.0-1, full speed
 ```
 ### Result
-
+The sound card has been detected correctly. Sound can be played on the speakerphone and it's microphone recordes the sound. Due to a very loud level the recording is distorted. 
 
 ## Jabra SPEAK2.75
 ```
 ```
 ### Result
-The Jabra Speak2 has been detected correctly. Sound can be played on the speakerphone
+The sound card has been detected correctly. Sound can be played on the speakerphone and it's microphone recordes the sound. Due to a very loud level the recording is distorted. 
