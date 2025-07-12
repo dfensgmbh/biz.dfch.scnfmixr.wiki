@@ -1,5 +1,8 @@
 # Show all active sound cards
 
+To show all active ALSA sound cards in the system, type in the following command: `cat /proc/asound/cards`.
+## Example
+
 ```
 admin@raspberrypi:~ $ cat /proc/asound/cards
 
@@ -11,6 +14,11 @@ admin@raspberrypi:~ $ cat /proc/asound/cards
                       EPOS EPOS EXPAND 30T at usb-xhci-hcd.0-1, full speed
 ```
 
+# Show stream information for ALSA sound card
+
+To show stream information for a specific ALSA sound card, type in the following command: `cat /proc/asound/card2/stream0`  (where **2** is the index of the ALSA sound card).
+
+## Example
 ```
 admin@raspberrypi:~ $ cat /proc/asound/card2/stream0
 
