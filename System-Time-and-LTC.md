@@ -1,5 +1,5 @@
 # The Problem
-The scnfmixr is built as a stand-alone, not-connected device. It has no wireless or network capabiliies - only audio and storage devices are accepted. Furthermore, the scnfmixr does not have a battery-powered clock (and even if it had it, this would eventually run out of sync). Therefore, there is no means to have a reliable time source in the system. This will affect SMPTE and timestamp information on the recordings.
+The scnfmixr is built as a stand-alone, not-connected device. It has no wireless or network capabilities - only audio and storage devices are accepted. Furthermore, the scnfmixr does not have a battery-powered clock (and even if it had it, this would eventually run out of sync). Therefore, there is no means to have a reliable time source in the system. This will affect SMPTE and timestamp information on the recordings.
 
 # The Solution
 
@@ -9,7 +9,7 @@ The user is requested to enter date and time upon every system start.
 
 ## Option B - LTC Sync
 
-With this option, the scnfmixr will parse LTC (SMPTE Linear Timecode) via one of its audio interfaces. Indeally, coming from one of the phones, that will be very liekely to have an accurate time set.
+With this option, the scnfmixr will parse LTC (SMPTE Linear Timecode) via one of its audio interfaces. Indeally, coming from one of the phones, that will be very likely to have an accurate time set.
 
 ```
 sudo apt-get -y install jacklib-jack2-dev
