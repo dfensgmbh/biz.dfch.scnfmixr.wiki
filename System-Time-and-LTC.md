@@ -95,8 +95,8 @@ Copyright (C) GPL 2006,2012 Robin Gareus <robin@gareus.org>
 #### LTCGenerator
 
 * Free version only supports current time (but not **date** via "user bits", which makes it not usable for this use case).
-* Frame rate has to be selected (default: 23.976).
-* Popup notifies the user only current date and time can be selected (must be dismissed with "OK).
+* Frame rate has to be selected (default: `23.976`).
+* Popup notifies the user only current date and time can be selected (must be dismissed with "OK2).
 * [LTC-Generator](https://apps.apple.com/gb/app/ltc-generator/id1467829287?platform=iphone)
 
 ```
@@ -121,14 +121,16 @@ Copyright (C) GPL 2006,2012 Robin Gareus <robin@gareus.org>
 * [Timecode Gen](https://apps.apple.com/gb/app/timecode-gen/id6498150459?platform=iphone)
 
 #### Protern Clock: LTC Generator Version 1.3, Build 18
+
 * Version in CH store: `10 CHF`
 * Version only supports UTC time
-* Version includes Date and Century (instead of time zone, but can be swapped)
+* Version includes (vis "user bits") Date and Century (instead of time zone, but can be swapped)
 * Frame Rate: 24 fps, 25 fps, 29.97 fps or 30 fps
 * Sample Rate: 44'100 Hz or 48'000 Hz
 * Correction: None or Atomic (+37 secs)
 * Channel: left, right or both
 * Level: The application's output level is always -18 dBFS. The output level has to be ajusted with the iPhone's volume control buttons
+* [Protern Clock: LTC Generator](https://apps.apple.com/us/app/protern-clock-ltc-generator/id6444395457)
 
 ```
 20250713   13:48:24:28 | 10215850 10217452   | 1752414672.366239669  1752414672.399612468 | -19.2dB
