@@ -15,7 +15,7 @@ We tested several speakerphones and headsets, which you will find below.
 * Card detection OK.
 * Playback OK.
 * Capture OK.
-* Capture level seems very high and leads to slight distortion.
+* Default capture level seems very high and leads to slight distortion (at `50cm` distance).
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/epos_expand_30t.py)
 
 
@@ -24,9 +24,11 @@ We tested several speakerphones and headsets, which you will find below.
 ```
 EPOS EPOS EXPAND 40T
 ```
-
 ### Result
-The sound card has been detected correctly. Sound can be played on the speakerphone and its microphone recordes the sound. No distortion.
+* Card detection OK.
+* Playback OK.
+* Capture OK.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/epos_expand_40t.py)
 
 
 
