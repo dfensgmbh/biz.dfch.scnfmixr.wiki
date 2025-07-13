@@ -188,3 +188,18 @@ tbd, C-Media Electronics Inc. USB PnP Sound Device
 * Capture OK.
 * Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally). This one identifies itself additionally as `Antlion`.
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/antlion_audio.py)
+
+
+## Ugreen KTMicro KT USB
+
+```
+????:???? KTMicro KT USB Audio
+```
+
+### Result
+
+* Card detection OK: `???`.
+* Playback OK.
+* Capture OK.
+* Note: This device is only active, if there is a TRRS cable plugged into it during initialisation. Depending on the cable used (TRS, TRRS) it will only identify itself as a playback or capture device.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/ugreen_ktmicro.py)
