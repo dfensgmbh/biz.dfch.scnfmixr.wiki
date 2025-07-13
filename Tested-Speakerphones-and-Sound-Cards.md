@@ -173,3 +173,18 @@ tbd, C-Media Electronics Inc. USB PnP Sound Device
 * Capture OK.
 * Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally). This one identifies itself additionally as `Unitek Y-247A`.
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/ugreen-a2.py)
+
+
+## Antlion Audio Antlion USB adapter
+
+```
+0d8c:002c C-Media Electronics, Inc. Antlion USB adapter
+```
+
+### Result
+
+* Card detection OK: `adapter`.
+* Playback OK.
+* Capture OK.
+* Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally). This one identifies itself additionally as `Antlion`.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/antlion_audio.py)
