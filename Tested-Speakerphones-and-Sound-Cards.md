@@ -92,3 +92,40 @@ We tested several speakerphones and headsets, which you will find below.
 * Capture OK.
 * Default capture level seems very high and leads to slight distortion (at `50cm` distance).
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/jabra_speak2_J75.py)
+
+# Sound Cards
+
+We tested several sound cards, which you will find below.
+
+## Sound Devices MixPre-3 II
+
+```
+tbd, Sound Devices, LLC MixPre-3 II
+```
+
+### Result
+
+* Card detection OK: `II`.
+* Playback OK.
+* Capture OK.
+* Supports up to `96000Hz`.
+* The device will switch to `96k` mode when powered on and connected to a Pi 4 or 5 that starts up. This will lead to a reboot of the device and disable NoiseAssist.
+* This is the 2020 version (which is not built any more). Newer version has not been tested.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/sound_devices_mixpre3ii.py)
+
+
+## Sound Devices MixPre-6 II
+
+```
+tbd, Sound Devices, LLC MixPre-6 II
+```
+
+### Result
+
+* Card detection OK: `II`.
+* Playback OK.
+* Capture OK.
+* Supports up to `96000Hz`.
+* The device will switch to `96k` mode when powered on and connected to a Pi 4 or 5 that starts up. This will lead to a reboot of the device and disable NoiseAssist.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/sound_devices_mixpre6ii.py)
+
