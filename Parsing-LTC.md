@@ -1,0 +1,91 @@
+# The Problem
+The scnfmixr is built as a stand-alone, not-connected device. It has no wireless or network capabiliies - only audio and storage devices are accepted. Furthermore, the scnfmixr does not have a battery-powered clock (and even if it had it, this would eventually run out of sync). Therefore, there is no means to have a reliable time source in the system. This will affect SMPTE and timestamp information on the recordings.
+
+# The Solution
+
+## Option A - Manual Input
+
+The user is requested to enter date and time upon every system start.
+
+## Option B - LTC Sync
+
+With this option, the scnfmixr will parse LTC (SMPTE Linear Timecode) via one of its audio interfaces. Indeally, coming from one of the phones, that will be very liekely to have an accurate time set.
+
+```
+sudo apt-get -y install jacklib-jack2-dev
+sudo apt-get -y install libsndfile-dev
+sudo apt-get -y install libltc-dev
+git clone https://github.com/x42/libltc.git
+cd ltc-tools
+make
+make install
+```
+
+This has been tested on Raspberry Pi OS bookworm `6.12.25-rpt-rpi-2712`.
+
+### Reading LTC
+
+`jltcdump` will parse LTC from aJACK port directly (eg. `jltcdump -F genltc:ltc`). It will then dump continuously LTC information:
+
+```
+00250713   11:00:51:02 |  2176509  2178428   | 1752397641.042908784  1752397641.082887771 | -18.9dB
+00250713   11:00:51:03 |  2178429  2180348   | 1752397641.082908631  1752397641.122885378 | -18.9dB
+00250713   11:00:51:04 |  2180349  2182268   | 1752397641.122906799  1752397641.162885822 | -18.9dB
+00250713   11:00:51:05 |  2182269  2184188   | 1752397641.162906924  1752397641.202885812 | -18.9dB
+00250713   11:00:51:06 |  2184189  2186108   | 1752397641.202906643  1752397641.242889311 | -18.9dB
+00250713   11:00:51:07 |  2186109  2188028   | 1752397641.242894494  1752397641.282898184 | -18.9dB
+00250713   11:00:51:08 |  2188029  2189948   | 1752397641.282908312  1752397641.322885727 | -18.9dB
+00250713   11:00:51:09 |  2189949  2191868   | 1752397641.322908448  1752397641.362886061 | -18.9dB
+00250713   11:00:51:10 |  2191869  2193788   | 1752397641.362908145  1752397641.402886508 | -18.9dB
+00250713   11:00:51:11 |  2193789  2195708   | 1752397641.402907940  1752397641.442885741 | -18.9dB
+```
+
+Note: this dump has been parsed from `jltcgen`(via `genltc:ltc`). For unknown reasons, the year of the parsed date looks like `0025` instead of `2025`. `jltcgen` however, reports this date:
+
+```
+$ jltcgen  -l -t 11:00:00:25
+
+cfg LTC:   13/07/25 (DD/MM/YY) 11:00:01:00 +0000
+start LTC: 13/07/25 (DD/MM/YY) 11:00:01:00 +0000
+```
+
+### Installation
+
+Installation via `make install` will install like this:
+
+```
+$ make install
+
+install -d /usr/local/bin
+install -m755 jltcdump /usr/local/bin
+install -m755 jltcgen /usr/local/bin
+install -m755 ltcdump /usr/local/bin
+install -m755 ltcgen /usr/local/bin
+install -m755 jltc2mtc /usr/local/bin
+install -m755 jltctrigger /usr/local/bin
+install -m755 jltcntp /usr/local/bin
+install -d /usr/local/share/man/man1
+install -m644 jltcdump.1 /usr/local/share/man/man1
+install -m644 jltcgen.1 /usr/local/share/man/man1
+install -m644 ltcdump.1 /usr/local/share/man/man1
+install -m644 ltcgen.1 /usr/local/share/man/man1
+install -m644 jltc2mtc.1 /usr/local/share/man/man1
+install -m644 jltctrigger.1 /usr/local/share/man/man1
+install -m644 jltcntp.1 /usr/local/share/man/man1
+```
+
+### Version
+
+```
+jltcgen 0.7.0
+
+Copyright (C) 2012 Robin Gareus <robin@gareus.org>
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+
+```
+jltcdump version 0.7.0
+
+Copyright (C) GPL 2006,2012 Robin Gareus <robin@gareus.org>
+```
