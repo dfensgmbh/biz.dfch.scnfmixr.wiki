@@ -129,3 +129,32 @@ tbd, Sound Devices, LLC MixPre-6 II
 * The device will switch to `96k` mode when powered on and connected to a Pi 4 or 5 that starts up. This will lead to a reboot of the device and disable NoiseAssist.
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/sound_devices_mixpre6ii.py)
 
+
+## Sabrent C-Media Electronics Inc. USB Audio Device
+
+```
+tbd, C-Media Electronics Inc. USB PnP Sound Device
+```
+
+### Result
+
+* Card detection OK: `??`.
+* Playback OK.
+* Capture OK.
+* Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally).
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/sabrent.py)
+
+
+## RaidSonic Technology ICY BOX IB-AC527
+
+```
+tbd, C-Media Electronics Inc. USB PnP Sound Device
+```
+
+### Result
+
+* Card detection OK: `??`.
+* Playback OK.
+* Capture OK.
+* Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally).
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/icybox_ib_ac527.py)
