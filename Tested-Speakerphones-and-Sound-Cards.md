@@ -16,7 +16,7 @@ We tested several speakerphones and headsets, which you will find below.
 * Playback OK.
 * Capture OK.
 * Capture level seems very high and leads to slight distortion.
-* [Stream0 info|../blob/dev/tests/alsa_usb/alsa_stream0/epos_expand_30t.py]
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/epos_expand_30t.py)
 
 
 ## EPOS EXPAND 40T
