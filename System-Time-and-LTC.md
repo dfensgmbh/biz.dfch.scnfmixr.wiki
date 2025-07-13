@@ -89,3 +89,17 @@ jltcdump version 0.7.0
 
 Copyright (C) GPL 2006,2012 Robin Gareus <robin@gareus.org>
 ```
+
+### Timecode Generator
+
+#### LTC-Generator
+
+* Free version only supports current date and time (which is good for our case).
+* Frame rate has to be selected (default: 23.976).
+* Popup notifies the user only current date and time can be selected (must be dismissed with "OK).
+* [LTC-Generator](https://apps.apple.com/gb/app/ltc-generator/id1467829287?platform=iphone)
+
+#### Timecode Gen
+* Version in CH store: `5 CHF`
+* Has not yet been tested.
+* [Timecode Gen](https://apps.apple.com/gb/app/timecode-gen/id6498150459?platform=iphone)
