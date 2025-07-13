@@ -158,3 +158,18 @@ tbd, C-Media Electronics Inc. USB PnP Sound Device
 * Capture OK.
 * Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally).
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/icybox_ib_ac527.py)
+
+
+## UGREEN A2
+
+```
+0d8c:0014 C-Media Electronics, Inc. Audio Adapter (Unitek Y-247A)
+```
+
+### Result
+
+* Card detection OK: `Device`.
+* Playback OK.
+* Capture OK.
+* Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally). This one identifies itself additionally as `Unitek Y-247A`.
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/ugreen-a2.py)
