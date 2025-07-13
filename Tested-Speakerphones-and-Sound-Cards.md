@@ -172,7 +172,7 @@ tbd, C-Media Electronics Inc. USB PnP Sound Device
 * Playback OK.
 * Capture OK.
 * Note: there is another adapter also identifiying as "C-Media Electronics Inc." which is a completely different brand and model (but probably uses the same chipset internally). This one identifies itself additionally as `Unitek Y-247A`.
-* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/ugreen-a2.py)
+* [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/ugreen_a2.py)
 
 
 ## Antlion Audio Antlion USB adapter
