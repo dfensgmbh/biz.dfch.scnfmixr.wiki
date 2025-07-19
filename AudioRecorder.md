@@ -10,4 +10,6 @@ The audio recorder currently has the following features:
 * Audio format FLAC (compression level 5), this leads to roughly `MB` per hour.
 * `24` bit, at `48000Hz`
 
+The recording capability is implemented via [`jack_capture`](https://github.com/kmatheussen/jack_capture).
+
 For mixing capabilities, see [[AudioMixer]].
