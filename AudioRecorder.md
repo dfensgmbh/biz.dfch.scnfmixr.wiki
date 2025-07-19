@@ -7,7 +7,7 @@ The audio recorder currently has the following features:
   * date: `yyyy-MM-dd`; year, month, day; eg. *1927-03-23*
   * time: `HH-mm-ss`; time hours (24h format), minutes, seconds; eg. *22:38:34*
   * bus: `MX\d`; the bus number being recorded; eg. *MX3*
-* Audio format FLAC (compression level 5), this leads to roughly `MB` per hour.
+* Audio format FLAC (compression level 5), this leads to roughly `274MB` per hour for a 2 channel recording.
 * `24` bit, at `48000Hz`
 
 The recording capability is provided via [`jack_capture`](https://github.com/kmatheussen/jack_capture) stand-alone binary.
