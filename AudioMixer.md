@@ -1,9 +1,9 @@
 The `AudioMixer` supports
 
-* 3 audio devices
-  * LCL, local audio device, 2 channels, up to 48000Hz
-  * EX1, external audio device 1, 2 channels, up to 48000Hz
-  * EX2, external audio device 2, 2 channels, up to 48000Hz
+* 3 USB class-compliant audio devices
+  * LCL, local audio device, up to 2 channels, up to 48000Hz
+  * EX1, external audio device 1, up to 2 channels, up to 48000Hz
+  * EX2, external audio device 2, up to 2 channels, up to 48000Hz
 
 * 3 input signal chains, featuring:
   * HPF, lo-cut filter
@@ -25,5 +25,7 @@ The `AudioMixer` supports
 
 * 1 12-channel track iso bus
   Combining all 3 audio inputs (stereo, DRY and WET)
+
+The mixing capability is provided via [`ecasound`](https://github.com/kaivehmanen/ecasound/) stand-alone binary. The integration of audio devices is impleented via [`Zita-ajbridge`](https://kokkinizita.linuxaudio.org/linuxaudio/zita-ajbridge-doc/quickguide.html) as stand-alone binary.
 
 For recording capabilities, see [[AudioRecorder]].
