@@ -80,3 +80,22 @@ So, upon every message dispatch, "high" will be processed first and completely, 
   ```
 
   Now, `_on_message()` is not called upon messages any more.
+
+* Defining a notification message:
+  ```
+  class ArbitraryMediumNotification(NotificationMedium):
+    """An arbitrary notification message with MessagePriority.MEDIUM."""
+  ```
+
+* Defining a command message with a value:
+  ```
+  class ArbitraryHighCommand(CommandHigh):
+    """An arbitrary command message with MessagePriority.HIGH."""
+
+    value: str
+
+    def __init(self, value: str):
+      super().__init__()
+  ```
+
+  Note: you **have to** create a ctor and call `super().__init__()` to pass values into the class and retain message priority.
