@@ -9,3 +9,5 @@ The audio recorder currently has the following features:
   * bus: `MX\d`; the bus number being recorded; eg. *MX3*
 * Audio format FLAC (compression level 5), this leads to roughly `MB` per hour.
 * `24` bit, at `48000Hz`
+
+Also see [[AudioMixer]].
