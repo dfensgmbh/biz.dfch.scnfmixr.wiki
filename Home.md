@@ -4,3 +4,7 @@ Welcome to the biz.dfch.PhoneTap wiki!
 * [[FAQ]]
 * [[Tested-Speakerphones-and-Sound-Cards]]
 * [[System Time and LTC]]
+
+Notes about implementation:
+
+* [[MessageQueue]]
