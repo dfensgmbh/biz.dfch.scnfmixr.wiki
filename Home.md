@@ -7,4 +7,5 @@ Welcome to the biz.dfch.PhoneTap wiki!
 
 Notes about implementation:
 
+* [[AudioMixer]]
 * [[MessageQueue]]
