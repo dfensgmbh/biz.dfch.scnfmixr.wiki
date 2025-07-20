@@ -75,7 +75,7 @@ class IBusSinkPoint(ISinkPoint): ...
 class IBusDevice(IDevice): ...
 ```
 
-### Ddenormalised
+### Denormalised
 
 All "audio" (or better signal processing) objects derive from `IConnectablePointOrSet` and connect via `ISignalPath`. Here is a quick overview of the hierarchy:
 
