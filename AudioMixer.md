@@ -28,4 +28,53 @@ The `AudioMixer` supports
 
 The mixing capability is provided via [`ecasound`](https://github.com/kaivehmanen/ecasound/) stand-alone binary. The integration of audio devices is impleented via [`Zita-ajbridge`](https://kokkinizita.linuxaudio.org/linuxaudio/zita-ajbridge-doc/quickguide.html) as stand-alone binary.
 
+# Audio objects
+
+All "audio" (or better signal processing) objects derive from `IConnectablePointOrSet` and connect via `ISignalPath`. Here is a quick overview of the hierarchy:
+
+* `IConnectablePointOrSet`
+* `IConnectablePoint`
+  * `IConnectableSourcePoint`
+  * `IConnectableSinkPoint`
+  * `ISourcePoint`
+  * `ISinkPoint`
+  * `ISourceOrSinkPoint`
+    * `ISourcePoint`
+      * `ITerminalSourcePoint`
+      * `IBusSourcePoint`
+    * `ISinkPoint`
+      * `ITerminalSinkPoint`
+      * `IBusSinkPoint`
+    * `ITerminalSourceOrSinkPoint`
+      * `ITerminalSourcePoint`
+      * `ITerminalSinkPoint`
+    * `IBusSourceOrSinkPoint`
+      * `IBusSourcePoint`
+      * `IBusSinkPoint`
+* `IConnectablePointSet`
+  * `IConnectableSourcePointSet`
+  * `IConnectableSinkPointSet`
+  * `ISourceOrSinkDevice`
+    * `ISourceDevice`
+    * `ISinkDevice`
+    * `ITerminalSourceOrSinkDevice`
+      * `ITerminalSourceDevice`
+      * `ITerminalSinkDevice`
+    * `IChannel`
+      * `MonoChannel`
+      * `Stereohannel`
+  * `ISourceDevice`
+    * `IDevice`
+      * `IBusDevice`
+      * `ITerminalDevice`
+    * `ITerminalSourceDevice`
+      * `ITerminalDevice`
+  * `ISinkDevice`
+    * `IDevice`
+      * `ITerminalDevice`
+      * `IBusDevice`
+    * `ITerminalSinkDevice`
+      * `ITerminalDevice`
+
+
 For recording capabilities, see [[AudioRecorder]].
