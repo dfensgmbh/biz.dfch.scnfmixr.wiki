@@ -66,6 +66,33 @@ The mixing capability is provided via [`ecasound`](https://github.com/kaivehmane
        +----------------------------------+
 ```
 
+```
+* IConnectablePointOrSet
+  imports
+    * ISignalPath
+
+ISignalPath
+  imports
+    * IConnectableSourcePoint, IConnectableSinkPoint
+
+IConnectableSourcePoint
+  imports
+    * IConnectablePoint, IConnectableSource
+IConnectableSinkPoint
+  imports
+    * IConnectablePoint, IConnectableSink
+
+IConnectablePoint
+  imports
+    * IConnectablePointOrSet
+
+IConnectableSource
+  imports
+    * IConnectablePointOrSet
+IConnectableSink
+  imports
+    * IConnectablePointOrSet```
+
 ### Denormalised
 
 All "audio" (or better signal processing) objects derive from `IConnectablePointOrSet` and connect via `ISignalPath`. Here is a quick overview of the hierarchy:
