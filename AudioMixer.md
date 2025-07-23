@@ -91,7 +91,8 @@ IConnectableSource
     * IConnectablePointOrSet
 IConnectableSink
   imports
-    * IConnectablePointOrSet```
+    * IConnectablePointOrSet
+```
 
 ### Denormalised
 
