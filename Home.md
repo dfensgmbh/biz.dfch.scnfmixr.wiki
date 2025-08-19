@@ -10,3 +10,4 @@ Notes about implementation:
 * [[AudioMixer]]
 * [[AudioRecorder]]
 * [[MessageQueue]]
+* [[Information Sounds]]
