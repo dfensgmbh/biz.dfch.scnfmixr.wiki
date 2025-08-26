@@ -11,3 +11,4 @@ Notes about implementation:
 * [[AudioRecorder]]
 * [[MessageQueue]]
 * [[Information Sounds]]
+* [[Images-and-Prototypes-Overview]]
