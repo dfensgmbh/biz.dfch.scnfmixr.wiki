@@ -62,13 +62,16 @@ test successfull
 ### test case 3: A2199 with extension, with HDMI
 ```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable
+```
 ### result
 Sound only on iPhone, picture on monitor
 test NOT successfull
 
 
 ### test case 4: A2199 with extension, with HDMI
+```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
+```
 ### result
 Sound only on iPhone, picture on monitor
 test NOT successfull
