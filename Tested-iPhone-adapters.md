@@ -3,28 +3,36 @@ We have tested several iPhone adapters
 # iPhone adapters
 ## Satechi
 ### test case 1: Satechi without extension and without HDMI
+```
 iPhone 16, EPOS 40T, power cable
+```
 ### result
 Sound over EPOS
 test successful
 
 
 ### test case 2: Satechi without extension, with HDMI
+```
 iPhone 16, EPOS 40T, power cable, HDMI to monitor
+```
 ### result
 Sound over EPOS, picture on monitor
 test successfull
 
 
 ### test case 3: Satechi with extension, without HDMI
+```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable
+```
 ### result
 Sound over EPOS, picture on monitor
 test successfull
 
 
 ### test case 4: Satechi with extension, with HDMI
+```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
+```
 ### result
 Sound over EPOS, picture on monitor
 test successfull
@@ -34,20 +42,25 @@ test successfull
 
 ## iPhone adapter Model A2119
 ### test case 1: A2119 without extension, without HDMI
+```
 iPhone 16, EPOS 40T, power cable
+```
 ### result
 Sound over EPOS
 test successful
 
 
 ### test case 2: A2119 without extension, with HDMI
+```
 iPhone 16, EPOS 40T, power cable, HDMI to monitor
+```
 ### result
 Sound over EPOS, picture on monitor
 test successfull
 
 
 ### test case 3: A2199 with extension, with HDMI
+```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable
 ### result
 Sound only on iPhone, picture on monitor
