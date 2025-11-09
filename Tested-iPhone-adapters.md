@@ -1,7 +1,7 @@
 We have tested several iPhone adapters
 
 # iPhone adapters
-## Satechi
+## Satechi R-R-Gpd-ST-UCMPAM
 ### test case 1: Satechi without extension and without HDMI
 ```
 iPhone 16, EPOS 40T, power cable
