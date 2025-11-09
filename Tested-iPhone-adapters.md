@@ -1,0 +1,1 @@
+We have tested several iPhone adapters
