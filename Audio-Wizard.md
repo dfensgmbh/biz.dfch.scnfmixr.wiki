@@ -4,6 +4,6 @@ TODO
 ## DE
 Anneliese
 ## FR
-Cedric
+Sophie
 ## IT
 Antonio
