@@ -90,7 +90,7 @@ test successfull
 
 ### test case 4: ICY BOX IB-DK4061-CPD Multi-Dockingstation with extension, with HDMI
 ```
-iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
+iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor (both HDMI ports)
 ```
 ### result
 Sound over EPOS, picture on monitor and phone screen
