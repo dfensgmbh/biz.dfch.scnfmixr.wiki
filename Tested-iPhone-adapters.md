@@ -113,5 +113,5 @@ test successfull
 iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
 ```
 ### result
-Sound over EPOS, picture on monitor and phone screen
-test successfull
+Sound over EPOS, no picture
+test unsuccessfull
