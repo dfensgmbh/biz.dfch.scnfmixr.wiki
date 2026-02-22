@@ -79,7 +79,6 @@ test NOT successfull
 
 ## ICY BOX IB-DK4061-CPD Multi-Dockingstation
 
-
 ### test case 3: ICY BOX IB-DK4061-CPD Multi-Dockingstation with extension, without HDMI
 ```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable
@@ -90,6 +89,26 @@ test successfull
 
 
 ### test case 4: ICY BOX IB-DK4061-CPD Multi-Dockingstation with extension, with HDMI
+```
+iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
+```
+### result
+Sound over EPOS, picture on monitor and phone screen
+test successfull
+
+
+## ICY BOX IB-DK4050-CPD Multi-Dockingstation
+
+### test case 3: ICY BOX IB-DK4050-CPD Multi-Dockingstation with extension, without HDMI
+```
+iPhone 16, USB-C extension cable, EPOS 40T, power cable
+```
+### result
+Sound over EPOS, picture only on phone screen
+test successfull
+
+
+### test case 4: ICY BOX IB-DK4050-CPD Multi-Dockingstation with extension, with HDMI
 ```
 iPhone 16, USB-C extension cable, EPOS 40T, power cable, HDMI to monitor
 ```
