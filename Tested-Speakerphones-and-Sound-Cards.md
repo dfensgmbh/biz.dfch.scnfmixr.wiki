@@ -93,6 +93,12 @@ We tested several speakerphones and headsets, which you will find below.
 * Default capture level seems very high and leads to slight distortion (at `50cm` distance).
 * [Stream0 info](../blob/dev/tests/alsa_usb/alsa_stream0/jabra_speak2_J75.py)
 
+## Audio-Technica Corp. ATH-M50xSTS-USB
+
+```
+0909:005d Audio-Technica Corp. ATH-M50xSTS-USB
+```
+
 # Sound Cards
 
 We tested several sound cards, which you will find below.
